@@ -1,0 +1,20 @@
+# Dane (CSV z Kaggle i wynik czyszczenia) - nie commitujemy
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

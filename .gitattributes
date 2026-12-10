@@ -1,0 +1,13 @@
+# Wszystkie pliki tekstowe zawsze z końcami linii LF (w repo i na dysku)
+* text=auto eol=lf
+
+# Pliki binarne - bez konwersji
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.parquet binary
+*.pkl binary
+*.joblib binary
